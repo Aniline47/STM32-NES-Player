@@ -1,0 +1,16 @@
+sdram\lv_font.o: ..\LVGL\src\lv_font.c
+sdram\lv_font.o: ..\LVGL\src\lv_font.h
+sdram\lv_font.o: ..\LVGL\src\lv_conf_internal.h
+sdram\lv_font.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\lv_font.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\lv_font.o: ../LVGL/lv_conf.h
+sdram\lv_font.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\lv_font.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+sdram\lv_font.o: ..\LVGL\src\lv_symbol_def.h
+sdram\lv_font.o: ..\LVGL\src\lv_area.h
+sdram\lv_font.o: ..\LVGL\src\lv_utils.h
+sdram\lv_font.o: ..\LVGL\src\lv_log.h
+sdram\lv_font.o: ..\LVGL\src\lv_types.h
+sdram\lv_font.o: ..\LVGL\src\lv_assert.h
+sdram\lv_font.o: ..\LVGL\src\lv_mem.h
+sdram\lv_font.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,14 @@
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c
+sdram\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+sdram\stream_buffer.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\stream_buffer.o: ../Core/Inc/FreeRTOSConfig.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+sdram\stream_buffer.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/stream_buffer.h

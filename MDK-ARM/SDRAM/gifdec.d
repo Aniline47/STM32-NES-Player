@@ -1,0 +1,16 @@
+sdram\gifdec.o: ..\LVGL\src\gifdec.c
+sdram\gifdec.o: ..\LVGL\src\gifdec.h
+sdram\gifdec.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\gifdec.o: ..\LVGL\src\lv_fs.h
+sdram\gifdec.o: ..\LVGL\src\lv_conf_internal.h
+sdram\gifdec.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\gifdec.o: ../LVGL/lv_conf.h
+sdram\gifdec.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+sdram\gifdec.o: ..\LVGL\src\lv_log.h
+sdram\gifdec.o: ..\LVGL\src\lv_types.h
+sdram\gifdec.o: ..\LVGL\src\lv_mem.h
+sdram\gifdec.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\gifdec.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\gifdec.o: ..\LVGL\src\lv_color.h
+sdram\gifdec.o: ..\LVGL\src\lv_assert.h
+sdram\gifdec.o: ..\LVGL\src\lv_math.h

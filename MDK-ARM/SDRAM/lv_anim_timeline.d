@@ -1,0 +1,14 @@
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_anim_timeline.c
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_anim_timeline.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_anim.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_conf_internal.h
+sdram\lv_anim_timeline.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\lv_anim_timeline.o: ../LVGL/lv_conf.h
+sdram\lv_anim_timeline.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+sdram\lv_anim_timeline.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_mem.h
+sdram\lv_anim_timeline.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_types.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_assert.h
+sdram\lv_anim_timeline.o: ..\LVGL\src\lv_log.h

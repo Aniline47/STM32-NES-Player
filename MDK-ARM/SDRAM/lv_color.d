@@ -1,0 +1,13 @@
+sdram\lv_color.o: ..\LVGL\src\lv_color.c
+sdram\lv_color.o: ..\LVGL\src\lv_color.h
+sdram\lv_color.o: ..\LVGL\src\lv_conf_internal.h
+sdram\lv_color.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\lv_color.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\lv_color.o: ../LVGL/lv_conf.h
+sdram\lv_color.o: ..\LVGL\src\lv_assert.h
+sdram\lv_color.o: ..\LVGL\src\lv_log.h
+sdram\lv_color.o: ..\LVGL\src\lv_types.h
+sdram\lv_color.o: ..\LVGL\src\lv_mem.h
+sdram\lv_color.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\lv_color.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\lv_color.o: ..\LVGL\src\lv_math.h

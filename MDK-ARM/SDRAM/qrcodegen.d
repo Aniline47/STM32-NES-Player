@@ -1,0 +1,15 @@
+sdram\qrcodegen.o: ..\LVGL\src\qrcodegen.c
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\qrcodegen.o: ..\LVGL\src\qrcodegen.h
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\qrcodegen.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_assert.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_conf_internal.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\qrcodegen.o: ../LVGL/lv_conf.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_log.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_types.h
+sdram\qrcodegen.o: ..\LVGL\src\lv_mem.h

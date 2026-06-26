@@ -1,0 +1,17 @@
+sdram\lv_bidi.o: ..\LVGL\src\lv_bidi.c
+sdram\lv_bidi.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_bidi.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_conf_internal.h
+sdram\lv_bidi.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\lv_bidi.o: ../LVGL/lv_conf.h
+sdram\lv_bidi.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_txt.h
+sdram\lv_bidi.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_area.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_font.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_symbol_def.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_printf.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_types.h
+sdram\lv_bidi.o: ..\LVGL\src\lv_mem.h
+sdram\lv_bidi.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h

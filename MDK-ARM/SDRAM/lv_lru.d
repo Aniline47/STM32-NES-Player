@@ -1,0 +1,13 @@
+sdram\lv_lru.o: ..\LVGL\src\lv_lru.c
+sdram\lv_lru.o: ..\LVGL\src\lv_lru.h
+sdram\lv_lru.o: ..\LVGL\src\lv_conf_internal.h
+sdram\lv_lru.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+sdram\lv_lru.o: ..\LVGL\src\lv_conf_kconfig.h
+sdram\lv_lru.o: ../LVGL/lv_conf.h
+sdram\lv_lru.o: ..\LVGL\src\lv_types.h
+sdram\lv_lru.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+sdram\lv_lru.o: ..\LVGL\src\lv_math.h
+sdram\lv_lru.o: ..\LVGL\src\lv_mem.h
+sdram\lv_lru.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+sdram\lv_lru.o: ..\LVGL\src\lv_assert.h
+sdram\lv_lru.o: ..\LVGL\src\lv_log.h
