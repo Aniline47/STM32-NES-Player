@@ -1,4 +1,4 @@
-# STM32-NES-PLayer 
+# STM32-NES-Player
 
 ## 📝 简记  
 
